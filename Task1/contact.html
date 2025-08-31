@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — DevNest</title>
+    <meta
+      name="description"
+      content="Contact DevNest via our accessible form."
+    />
+    <link rel="canonical" href="https://example.devnest/" />
+    <meta name="theme-color" content="#11162a" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact — DevNest" />
+    <meta
+      property="og:description"
+      content="Contact DevNest via our accessible form."
+    />
+    <meta property="og:image" content="assets/images/ph-1.svg" />
+    <meta property="og:url" content="https://example.devnest/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="image" href="assets/images/logo.svg" imagesrcset />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "DevNest",
+        "url": "https://example.devnest",
+        "logo": "assets/images/logo.svg",
+        "sameAs": ["https://x.com/devnest", "https://github.com/devnest"]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "DevNest \u2014 Web Solutions",
+        "url": "https://example.devnest",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://example.devnest/search?q={query}",
+          "query-input": "required name=query"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header role="banner">
+      <div class="container navbar" aria-label="Primary">
+        <a class="site-brand" href="index.html">
+          <img
+            src="assets/images/logo.svg"
+            width="120"
+            height="40"
+            alt="DevNest logo"
+          />
+          <span class="subtle" aria-hidden="true">Web Solutions</span>
+        </a>
+        <button
+          class="btn secondary menu-toggle"
+          aria-expanded="false"
+          aria-controls="navlinks"
+        >
+          Menu
+        </button>
+        <nav id="navlinks" class="navlinks" role="navigation" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="container">
+      <section aria-labelledby="contact-title">
+        <h1 id="contact-title">Contact</h1>
+        <form id="contactForm" novalidate aria-describedby="form-help">
+          <p id="form-help" class="subtle">Fields marked * are required.</p>
+          <div class="form-row">
+            <div>
+              <label for="name">Name *</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                placeholder="Your name"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+            <div>
+              <label for="email">Email *</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+          </div>
+          <div>
+            <label for="subject">Subject *</label>
+            <input
+              id="subject"
+              name="subject"
+              type="text"
+              placeholder="How can we help?"
+              required
+            />
+          </div>
+          <div class="form-row">
+            <div class="full">
+              <label for="message">Message *</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Tell us more..."
+                required
+              ></textarea>
+            </div>
+          </div>
+          <div>
+            <input
+              id="consent"
+              name="consent"
+              type="checkbox"
+              required
+              aria-describedby="consent-desc"
+            />
+            <label for="consent">I agree to the processing of my data *</label>
+            <p id="consent-desc" class="subtle">
+              We only use your data to respond to your inquiry.
+            </p>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+          <div
+            id="formStatus"
+            role="status"
+            aria-live="polite"
+            class="subtle"
+          ></div>
+        </form>
+      </section>
+    </main>
+    <footer role="contentinfo">
+      <div class="container footer-grid">
+        <section>
+          <h3>DevNest</h3>
+          <p class="subtle">
+            High-performance websites with accessibility first. Built using
+            HTML5, CSS3 Grid/Flexbox, and Vanilla JS.
+          </p>
+        </section>
+        <section aria-label="Company">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+          </ul>
+        </section>
+        <section aria-label="Resources">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+            <li><a href="robots.txt">Robots</a></li>
+          </ul>
+        </section>
+        <section aria-label="Contact">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Contact form</a></li>
+            <li>
+              <a href="mailto:hello@devnest.example">hello@devnest.example</a>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="container subtle">© <span id="year"></span> DevNest.</div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

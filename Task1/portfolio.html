@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — DevNest</title>
+    <meta
+      name="description"
+      content="A selection of our recent projects with an interactive image gallery."
+    />
+    <link rel="canonical" href="https://example.devnest/" />
+    <meta name="theme-color" content="#11162a" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portfolio — DevNest" />
+    <meta
+      property="og:description"
+      content="A selection of our recent projects with an interactive image gallery."
+    />
+    <meta property="og:image" content="assets/images/ph-1.svg" />
+    <meta property="og:url" content="https://example.devnest/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="image" href="assets/images/logo.svg" imagesrcset />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "DevNest",
+        "url": "https://example.devnest",
+        "logo": "assets/images/logo.svg",
+        "sameAs": ["https://x.com/devnest", "https://github.com/devnest"]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "DevNest \u2014 Web Solutions",
+        "url": "https://example.devnest",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://example.devnest/search?q={query}",
+          "query-input": "required name=query"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header role="banner">
+      <div class="container navbar" aria-label="Primary">
+        <a class="site-brand" href="index.html">
+          <img
+            src="assets/images/logo.svg"
+            width="120"
+            height="40"
+            alt="DevNest logo"
+          />
+          <span class="subtle" aria-hidden="true">Web Solutions</span>
+        </a>
+        <button
+          class="btn secondary menu-toggle"
+          aria-expanded="false"
+          aria-controls="navlinks"
+        >
+          Menu
+        </button>
+        <nav id="navlinks" class="navlinks" role="navigation" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="container">
+      <section aria-labelledby="portfolio-title">
+        <h1 id="portfolio-title">Portfolio</h1>
+        <div class="gallery" role="list">
+          <figure role="listitem">
+            <img
+              src="assets/images/ph-2.svg"
+              width="800"
+              height="500"
+              loading="lazy"
+              alt="Project Alpha screenshot"
+              data-lightbox="Project Alpha"
+            />
+          </figure>
+          <figure role="listitem">
+            <img
+              src="assets/images/ph-3.svg"
+              width="800"
+              height="500"
+              loading="lazy"
+              alt="Project Beta screenshot"
+              data-lightbox="Project Beta"
+            />
+          </figure>
+          <figure role="listitem">
+            <img
+              src="assets/images/ph-4.svg"
+              width="800"
+              height="500"
+              loading="lazy"
+              alt="Project Gamma screenshot"
+              data-lightbox="Project Gamma"
+            />
+          </figure>
+          <figure role="listitem">
+            <img
+              src="assets/images/ph-5.svg"
+              width="800"
+              height="500"
+              loading="lazy"
+              alt="Project Delta screenshot"
+              data-lightbox="Project Delta"
+            />
+          </figure>
+          <figure role="listitem">
+            <img
+              src="assets/images/ph-6.svg"
+              width="800"
+              height="500"
+              loading="lazy"
+              alt="Project Epsilon screenshot"
+              data-lightbox="Project Epsilon"
+            />
+          </figure>
+          <figure role="listitem">
+            <img
+              src="assets/images/ph-7.svg"
+              width="800"
+              height="500"
+              loading="lazy"
+              alt="Project Zeta screenshot"
+              data-lightbox="Project Zeta"
+            />
+          </figure>
+          <figure role="listitem">
+            <img
+              src="assets/images/ph-8.svg"
+              width="800"
+              height="500"
+              loading="lazy"
+              alt="Project Eta screenshot"
+              data-lightbox="Project Eta"
+            />
+          </figure>
+        </div>
+        <dialog id="lightbox" aria-label="Image preview">
+          <figure id="lightbox-figure">
+            <img
+              id="lightbox-img"
+              src=""
+              alt="Selected portfolio image"
+              width="800"
+              height="500"
+            />
+            <figcaption id="lightbox-caption" class="subtle"></figcaption>
+          </figure>
+          <button
+            class="btn secondary"
+            id="lightbox-close"
+            aria-label="Close preview"
+          >
+            Close
+          </button>
+        </dialog>
+      </section>
+    </main>
+    <footer role="contentinfo">
+      <div class="container footer-grid">
+        <section>
+          <h3>DevNest</h3>
+          <p class="subtle">
+            High-performance websites with accessibility first. Built using
+            HTML5, CSS3 Grid/Flexbox, and Vanilla JS.
+          </p>
+        </section>
+        <section aria-label="Company">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+          </ul>
+        </section>
+        <section aria-label="Resources">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+            <li><a href="robots.txt">Robots</a></li>
+          </ul>
+        </section>
+        <section aria-label="Contact">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Contact form</a></li>
+            <li>
+              <a href="mailto:hello@devnest.example">hello@devnest.example</a>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="container subtle">© <span id="year"></span> DevNest.</div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

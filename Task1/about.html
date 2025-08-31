@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About — DevNest</title>
+    <meta
+      name="description"
+      content="We are a small team focused on performance, accessibility, and clean design."
+    />
+    <link rel="canonical" href="https://example.devnest/" />
+    <meta name="theme-color" content="#11162a" />
+    <meta name="robots" content="index,follow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="About — DevNest" />
+    <meta
+      property="og:description"
+      content="We are a small team focused on performance, accessibility, and clean design."
+    />
+    <meta property="og:image" content="assets/images/ph-1.svg" />
+    <meta property="og:url" content="https://example.devnest/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" as="image" href="assets/images/logo.svg" imagesrcset />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "DevNest",
+        "url": "https://example.devnest",
+        "logo": "assets/images/logo.svg",
+        "sameAs": ["https://x.com/devnest", "https://github.com/devnest"]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "DevNest \u2014 Web Solutions",
+        "url": "https://example.devnest",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://example.devnest/search?q={query}",
+          "query-input": "required name=query"
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header role="banner">
+      <div class="container navbar" aria-label="Primary">
+        <a class="site-brand" href="index.html">
+          <img
+            src="assets/images/logo.svg"
+            width="120"
+            height="40"
+            alt="DevNest logo"
+          />
+          <span class="subtle" aria-hidden="true">Web Solutions</span>
+        </a>
+        <button
+          class="btn secondary menu-toggle"
+          aria-expanded="false"
+          aria-controls="navlinks"
+        >
+          Menu
+        </button>
+        <nav id="navlinks" class="navlinks" role="navigation" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="blog.html">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1" class="container">
+      <nav
+        aria-label="Breadcrumbs"
+        class="subtle"
+        style="margin: 0.5rem 0 1rem"
+      >
+        <ol itemscope itemtype="https://schema.org/BreadcrumbList">
+          <li
+            itemprop="itemListElement"
+            itemscope
+            itemtype="https://schema.org/ListItem"
+          >
+            <a itemprop="item" href="index.html"
+              ><span itemprop="name">Home</span></a
+            >
+            <meta itemprop="position" content="1" />
+          </li>
+          ›
+          <li
+            itemprop="itemListElement"
+            itemscope
+            itemtype="https://schema.org/ListItem"
+          >
+            <span itemprop="name">About</span>
+            <meta itemprop="position" content="2" />
+          </li>
+        </ol>
+      </nav>
+      <section aria-labelledby="about-title">
+        <h1 id="about-title">About DevNest</h1>
+        <p>
+          We build inclusive web experiences. Our philosophy is simple: ship
+          small, test fast, iterate continuously.
+        </p>
+        <div class="grid grid-3">
+          <article class="card">
+            <h3>Values</h3>
+            <p>Accessibility, performance, and simplicity.</p>
+          </article>
+          <article class="card">
+            <h3>Stack</h3>
+            <p>
+              HTML5, CSS3, Vanilla JS — no heavy frameworks on marketing sites.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Approach</h3>
+            <p>Progressive enhancement and solid fundamentals.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer role="contentinfo">
+      <div class="container footer-grid">
+        <section>
+          <h3>DevNest</h3>
+          <p class="subtle">
+            High-performance websites with accessibility first. Built using
+            HTML5, CSS3 Grid/Flexbox, and Vanilla JS.
+          </p>
+        </section>
+        <section aria-label="Company">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+          </ul>
+        </section>
+        <section aria-label="Resources">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="sitemap.xml">Sitemap</a></li>
+            <li><a href="robots.txt">Robots</a></li>
+          </ul>
+        </section>
+        <section aria-label="Contact">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="contact.html">Contact form</a></li>
+            <li>
+              <a href="mailto:hello@devnest.example">hello@devnest.example</a>
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="container subtle">© <span id="year"></span> DevNest.</div>
+    </footer>
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
